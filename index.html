@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Privacy Policy</title>
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      font-size: 16px;
+      line-height: 1.7;
+      color: #1a1a1a;
+      background: #ffffff;
+      padding: 3rem 1.5rem;
+      max-width: 680px;
+      margin: 0 auto;
+    }
+    h1 {
+      font-size: 1.75rem;
+      font-weight: 600;
+      margin-bottom: 0.25rem;
+    }
+    .meta {
+      font-size: 0.875rem;
+      color: #666;
+      margin-bottom: 2.5rem;
+    }
+    h2 {
+      font-size: 1rem;
+      font-weight: 600;
+      margin-top: 2rem;
+      margin-bottom: 0.5rem;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      color: #444;
+    }
+    p { margin-bottom: 0.75rem; }
+    a { color: #1a1a1a; }
+    hr {
+      border: none;
+      border-top: 1px solid #e5e5e5;
+      margin: 2.5rem 0;
+    }
+    footer {
+      font-size: 0.8rem;
+      color: #999;
+      margin-top: 3rem;
+    }
+  </style>
+</head>
+<body>
+
+  <h1>Privacy Policy</h1>
+  <p class="meta">Last updated: <span id="date"></span></p>
+
+  <p>This privacy policy describes how this application ("the App") handles your data when you connect your WHOOP account.</p>
+
+  <h2>Who this app is for</h2>
+  <p>This is a personal application used solely by its developer. It is not distributed to the public and has no other users.</p>
+
+  <h2>Data collected</h2>
+  <p>The App accesses WHOOP data — including health and fitness metrics such as recovery scores, sleep data, strain, and heart rate — via the WHOOP API, using OAuth 2.0 authorization that you explicitly grant.</p>
+
+  <h2>How data is used</h2>
+  <p>Data retrieved from WHOOP is used for personal analysis and display. It is stored locally or in a private data store controlled solely by the developer.</p>
+
+  <h2>Data sharing</h2>
+  <p>Your data is not shared with any third parties. It is not sold, licensed, or disclosed to anyone.</p>
+
+  <h2>Data retention</h2>
+  <p>Data is retained only as long as useful for personal purposes and may be deleted at any time.</p>
+
+  <h2>Security</h2>
+  <p>Access tokens are stored securely and used only to make authorized requests to the WHOOP API on your behalf.</p>
+
+  <h2>Your rights</h2>
+  <p>You may revoke this application's access to your WHOOP account at any time via your WHOOP account settings.</p>
+
+  <h2>Contact</h2>
+  <p>For any questions about this policy, contact the developer directly.</p>
+
+  <hr />
+  <footer>This policy applies to the personal WHOOP integration application and no other service.</footer>
+
+  <script>
+    document.getElementById('date').textContent = new Date().toLocaleDateString('en-US', { year: 'numeric', month: 'long', day: 'numeric' });
+  </script>
+
+</body>
+</html>
